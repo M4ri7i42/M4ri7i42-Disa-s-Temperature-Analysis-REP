@@ -5,8 +5,11 @@ using Disa_s_Temperature_Analysis;
 
 
 
+Analyzer analyzerTool = new Analyzer();
 
+Console.WriteLine(analyzerTool);
 
+Console.ReadLine();
 
 
 

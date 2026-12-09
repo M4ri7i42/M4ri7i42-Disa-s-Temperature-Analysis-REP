@@ -6,7 +6,11 @@ using Disa_s_Temperature_Analysis;
 
 Analyzer analyzerTool = new Analyzer();
 
-analyzerTool.DisplayList();
+//analyzerTool.DisplayList();
+
+//analyzerTool.ReverseDisplayList();
+
+analyzerTool.MiddleTemperature();
 
 Console.ReadLine();
 

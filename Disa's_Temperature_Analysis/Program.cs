@@ -38,13 +38,23 @@ while (playing)
         case "1":
             Console.Clear();
             analyzerTool.DisplayList();
+
+            Console.WriteLine(); // Empty row
+
+            Console.Write("Press any button to continue: ");
             Console.ReadLine();
+
             Console.Clear();
+            
             break;
         
         case "2":
             Console.Clear();
             analyzerTool.MiddleTemperature();
+
+            Console.WriteLine(); // Empty row
+
+            Console.Write("Press any button to continue:");
             Console.ReadLine();
             Console.Clear();
             break;
@@ -52,6 +62,10 @@ while (playing)
         case "3":
             Console.Clear();
             analyzerTool.WarmestDay();
+
+            Console.WriteLine(); // Empty row
+
+            Console.Write("Press any button to continue:");
             Console.ReadLine();
             Console.Clear();
             break;
@@ -59,6 +73,11 @@ while (playing)
         case "4":
             Console.Clear();
             analyzerTool.ColdestestDay();
+
+
+            Console.WriteLine(); // Empty row
+
+            Console.Write("Press any button to continue:");
             Console.ReadLine();
             Console.Clear();
             break;
@@ -92,6 +111,7 @@ while (playing)
         default:
             Console.Clear();
             Console.WriteLine("Invalid menu option, try again!");
+
             break;
     }
 

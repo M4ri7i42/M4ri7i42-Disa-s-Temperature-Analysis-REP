@@ -6,11 +6,9 @@ using Disa_s_Temperature_Analysis;
 
 Analyzer analyzerTool = new Analyzer();
 
-//analyzerTool.DisplayList();
 
-//analyzerTool.ReverseDisplayList();
 
-analyzerTool.MiddleTemperature();
+
 
 Console.ReadLine();
 
@@ -26,15 +24,15 @@ while (playing)
 {
     Console.WriteLine("Welcome to the analyzer!");
     Console.WriteLine("To use the analyzer tool press corresponding option number:");
-    Console.WriteLine("(Option 1) [1]");
-    Console.WriteLine("(Option 2) [2]");
-    Console.WriteLine("(Option 3) [3]");
-    Console.WriteLine("(Option 4) [4]");
-    Console.WriteLine("(Option 5) [5]");
-    Console.WriteLine("(Option 6) [6]");
-    Console.WriteLine("(Option 7) [7]");
-    Console.WriteLine("(Option 8) [8]");
-    Console.WriteLine("(Option 9) [9]");
+    Console.WriteLine("(Display temperatures for may Month) [1]");
+    Console.WriteLine("(Display middle temperature of the month) [2]");
+    Console.WriteLine("(Display warmest day of the month) [3]");
+    Console.WriteLine("Display the coldest day of month) [4]");
+    Console.WriteLine("(Display the median value of the month) [5]");
+    Console.WriteLine("(Display the warmest to coldest day chronologically) [6]");
+    Console.WriteLine("(Display the days exceeding a given temperature) [7]");
+    Console.WriteLine("(Display the temperature for a given date and two days around it) [8]"); // Where gonna have to make a list with dates for this!
+    Console.WriteLine("(Display the most common temperature of the month) [9]");
     Console.WriteLine("(Exit application) [10]");
     
     Console.WriteLine(); // Creates an empty row
@@ -44,10 +42,11 @@ while (playing)
     switch (Console.ReadLine()?.Trim())
     {
         case "1":
-            //Anropa metod 1 här osv...
+            analyzerTool.DisplayList();
             break;
         
         case "2":
+            analyzerTool.MiddleTemperature();
             break;
         
         case "3":

@@ -10,12 +10,6 @@ Analyzer analyzerTool = new Analyzer();
 
 
 
-Console.ReadLine();
-
-
-
-
-
 
 
 bool playing = true;
@@ -38,52 +32,72 @@ while (playing)
     Console.WriteLine(); // Creates an empty row
 
     Console.Write("Type here: ");
-    
+
     switch (Console.ReadLine()?.Trim())
     {
         case "1":
+            Console.Clear();
             analyzerTool.DisplayList();
+            Console.ReadLine();
+            Console.Clear();
             break;
         
         case "2":
+            Console.Clear();
             analyzerTool.MiddleTemperature();
+            Console.ReadLine();
+            Console.Clear();
             break;
         
         case "3":
+            Console.Clear();
+            analyzerTool.WarmestDay();
+            Console.ReadLine();
+            Console.Clear();
             break;
 
         case "4":
+            Console.Clear();
+            analyzerTool.ColdestestDay();
+            Console.ReadLine();
+            Console.Clear();
             break;
-        
+
         case "5":
+            Console.Clear();
             break;
         
         case "6":
+            Console.Clear();
             break;
         
         case "7":
+            Console.Clear();
             break;
 
         case "8":
+            Console.Clear();
             break;
         
         case "9":
+            Console.Clear();
             break;
                 
         case "10":
             Console.Clear();
             playing = false;
             Console.WriteLine("Session Terminated");
-            Environment.Exit(0);
-            break;
+            return;
         
         default:
             Console.Clear();
             Console.WriteLine("Invalid menu option, try again!");
             break;
     }
+
+
+
 }
-    
 
 
 
@@ -92,7 +106,8 @@ while (playing)
 
 
 
-    
+
+
 
 
 

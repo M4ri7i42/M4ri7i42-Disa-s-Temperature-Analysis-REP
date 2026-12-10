@@ -61,8 +61,15 @@ namespace Disa_s_Temperature_Analysis
 
         }
 
+        public void WarmestDay()
+        {
+            Console.WriteLine($"The warmest day is {fullmonthWeekdays[0]} and the temperature is {fullmonthTemperatures[0]}");
+        }
 
-
+        public void ColdestestDay()
+        {
+            Console.WriteLine($"The coldest day is {fullmonthWeekdays[30]} and the temperature is {fullmonthTemperatures[30]}");
+        }
 
         public override string ToString()
         {
